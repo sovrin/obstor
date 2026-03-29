@@ -1,0 +1,33 @@
+{
+    "name": "obstor",
+    "version": "0.1.0",
+    "keywords": [
+        "object storage"
+    ],
+    "license": "MIT",
+    "author": {
+        "name": "Oleg Kamlowski",
+        "email": "oleg.kamlowski@thomann.io"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/sovrin/obstor.git"
+    },
+    "files": [
+        "dist",
+        "README.md"
+    ],
+    "type": "module",
+    "scripts": {
+        "format": "oxfmt",
+        "lint": "oxlint",
+        "lint:fix": "oxlint --fix"
+    },
+    "devDependencies": {
+        "oxfmt": "^0.42",
+        "oxlint": "^1.57",
+        "tsdown": "^0.21",
+        "tsx": "^4",
+        "typescript": "^5"
+    }
+}
